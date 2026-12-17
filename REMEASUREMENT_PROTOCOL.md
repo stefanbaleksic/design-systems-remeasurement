@@ -29,7 +29,7 @@ T1 is the published version of each dataset. T1 values are not changed by this p
 | Measurement | Planned date | Actual date |
 |---|---|---|
 | T1 | November 2026 | see section 2 |
-| T2 | 2026-12-17 | `[FILL after the run]` |
+| T2 | 2026-12-17 | 2026-12-17: Artefacts, Documentation, Open Fonts. Design Systems Dataset: data collected on 2026-12-17, build not complete (see `T2_RUN_LOG.md`). Open Icon Sets: not yet run. |
 | T3 | not later than 2027-01-12 | `[FILL after the run]` |
 
 After T3, the measurement continues once each month. A separate note will record that series.
