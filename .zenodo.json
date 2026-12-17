@@ -1,0 +1,18 @@
+{
+  "title": "Re-measurement Protocol for Open Design System Datasets",
+  "description": "<p>Protocol for the repeated measurement of five open datasets about design systems: Design Systems Dataset, Open Icon Sets Dataset, Design Systems Documentation Dataset, Design System Artefacts Dataset and Design System Open Fonts Dataset. It fixes the units, the frozen pipeline, the definition and classification of a change, and analyses that were specified before the second measurement (T2): stability of the measurement, and the association between public accessibility pages and accessibility checks in design system repositories. Version 1 was committed and tagged protocol-v1 before T2.</p>",
+  "upload_type": "other",
+  "license": "cc-by-4.0",
+  "version": "protocol-v1",
+  "creators": [
+    {"name": "Aleksić, Stefan B.", "orcid": "0009-0009-1537-296X"}
+  ],
+  "keywords": ["design systems", "accessibility", "re-measurement", "measurement stability", "pre-specified analysis", "open data"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25236145", "relation": "isRelatedTo", "resource_type": "dataset"},
+    {"identifier": "10.5281/zenodo.25236230", "relation": "isRelatedTo", "resource_type": "dataset"},
+    {"identifier": "10.5281/zenodo.24354032", "relation": "isRelatedTo", "resource_type": "dataset"},
+    {"identifier": "10.5281/zenodo.24248035", "relation": "isRelatedTo", "resource_type": "dataset"}
+  ],
+  "access_right": "open"
+}
