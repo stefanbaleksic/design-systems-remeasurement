@@ -1,9 +1,9 @@
 # T2 run log
 
 Measurement T2 of the re-measurement protocol (tag `protocol-v1`, DOI 10.5281/zenodo.25338196).
-All runs are on 2026-12-17 (UTC). The scripts are at the commits in section 2 of the protocol.
+All runs are on 2026-12-17 (UTC), except the repeat run of the Open Icon Sets Dataset on 2026-12-18 (section 5.1). The scripts are at the commits in section 2 of the protocol.
 AI tool (protocol 5.4): Claude, model Claude Opus 5.5, started the scripts and wrote this log.
-Deviations: see `DEVIATIONS.md` (rows of 2026-12-17).
+Deviations: see `DEVIATIONS.md` (rows of 2026-12-17 and 2026-12-18).
 
 ## Summary
 
@@ -13,7 +13,7 @@ Deviations: see `DEVIATIONS.md` (rows of 2026-12-17).
 | Design Systems Documentation Dataset | `7301238` | author's Mac | complete |
 | Design System Open Fonts Dataset | `9941f27` | cloud workspace | complete |
 | Design Systems Dataset | `280ea01` | cloud workspace | data collected; build stopped at `30_component_audit.py` |
-| Open Icon Sets Dataset | `ad7a0e0` | cloud workspace and Mac | not run: Iconify answered HTTP 429 |
+| Open Icon Sets Dataset | `ad7a0e0` | author's Mac (2026-12-18) | complete (repeat run, section 5.1); first attempts stopped at HTTP 429 |
 
 Environments:
 
