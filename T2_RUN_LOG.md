@@ -140,6 +140,32 @@ Result: `1_iconify.py` stopped with HTTP 429 (Too Many Requests) from `api.iconi
 workspace and then on the Mac. The script retries five times with a short back-off. The limit lasted longer.
 The script was not changed. The run must be repeated before 2026-12-22 with the dates moved to that day.
 
+### 5.1 Repeat run, 2026-12-18 (author's Mac, Python 3.15.2, git 2.50.1; dataset commit `ad7a0e0`)
+
+Settings: every date in `collect/common.py` moves one more day, to the collection day 2026-12-18:
+`COLLECTION_DAY` 2026-12-18, `CUTOFF` 2026-12-18 23:59:59 UTC, `DL30` 2026-11-18 to 2026-12-17,
+`DL30_PREV` 2026-10-19 to 2026-11-17, `DL365` 2025-12-19 to 2026-12-17, `JSDELIVR_WINDOW` 2026-11-17 to 2026-12-16.
+Script changes, each recorded in `DEVIATIONS.md` before the run that used it:
+`get_json` waits for `Retry-After` on HTTP 429 (attempt 2 still stopped: the API accepted one request per hour);
+`1_iconify.py` reads `iconify_categories_n` from the package `metadata.json` (check against T1: same value for all 156 sets
+whose package version did not change; file `checks/categories_pkg_vs_t1.csv`).
+
+Run: started 2026-12-18 09:26:36 UTC, ended 10:44:28 UTC, `run_collect exit 0`. All seven steps ran.
+Result: 571 rows collected (the release has 571). `7_compare.py`: 122 columns compared, 35,439 values match, 6,103 differ
+(report `tests/collection_compare.md`; its heading still says "collection day 2026-11-16", the script was not changed).
+The differences are not classified yet (protocol section 7).
+
+Files (author's Mac, `~/design-systems-t2/`):
+
+| File | SHA-256 |
+|---|---|
+| `t2_icons_2026-12-18.tgz` (collected.csv, work/*.json without clones, compare report, changed scripts, the three logs) | 326ada7432ad21593193772a74a3e83d18cbce1f1f57f58537095c6893cb1597 |
+| `t2_icons_scripts_2026-12-18.patch` (diff of `collect/` against `ad7a0e0`) | ce066641f73855f8329921bb0c5d7fcbade0ab000061e5dd8c6484d1f34f2514 |
+| `collect/work/collected.csv` | 9c96929e371701b6498ce56665a96796909d96861aea71f8f1cc6e7ffe5eac77 |
+| `tests/collection_compare.md` | 5180ed47646cb1d06f5c2803b9cf135636dce8f21bc8e41c83c121980c3db829 |
+| `icons_t2.log` (run log) | e5168136b9c197214cb4ddf6afb6dcd1b7c27c49d3fab1f55d7c1743eba8a87f |
+
+
 ## Not done
 
 - No table of S against C and no table of a predictor against S or C was computed.
